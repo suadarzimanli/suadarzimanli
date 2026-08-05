@@ -1,21 +1,49 @@
+# Suad Arzimanli
 
-<h1 align="center">Hi 👋, I'm Suad</h1>
-<h3 align="center">A passionate backend developer.</h3>
-<img align="right" alt="Coding" width="400" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGI5NGJkYjBlODM5ZDEzYTA1NTY4NzI4ZTFjOTE5YWFkMmVkYTFjMSZjdD1n/qgQUggAC3Pfv687qPC/giphy.gif">
+Full-stack .NET developer focused on ASP.NET Core, SQL Server, and Azure integrations. Also builds GIS-backed municipal and asset systems (ArcGIS, map services, Experience Builder).
 
+Based in Łódź, Poland · remote work for U.S. clients
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=suadarzimanli&label=Profile%20views&color=0e75b6&style=flat" alt="suadarzimanli" /> </p>
+[Portfolio](https://suadarzimanli.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/suadarzimanli/) · [Email](mailto:suad.arzimanli@gmail.com)
 
-- 🌱 I’m interested in **C#, .Net, GIS, Data**
+---
 
-<p align="left">
+### What I work on
+
+- **.NET / C#** — ASP.NET Core MVC & Web API, EF Core, Windows Forms, IIS
+- **Data** — SQL Server, T-SQL, ETL-style pipelines, Excel/CSV processing
+- **Cloud & auth** — Azure API Management, Entra ID (OIDC), OAuth2
+- **GIS** — ArcGIS Pro/Online, Feature Services, Experience Builder, Python/ArcPy
+
+---
+
+### Stack
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="36" height="36"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" width="36" height="36"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="36" height="36"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="36" height="36"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="36" height="36"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="36" height="36"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="36" height="36"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="36" height="36"/>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="36" height="36"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=suadarzimanli&show_icons=true&locale=en&layout=compact" alt="suadarzimanli" /></p>
+### Stats
 
-
-
-
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=suadarzimanli&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suadarzimanli&layout=compact&theme=default&hide_border=true" alt="Top languages" height="165"/>
+</p>
