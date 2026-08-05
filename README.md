@@ -34,10 +34,4 @@ I work on web apps, REST APIs, SQL Server, and map-driven systems — from backe
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
 
----
-
-### GitHub
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=suadarzimanli&layout=compact&theme=default&hide_border=true&langs_count=6)
-
-![Profile views](https://komarev.com/ghpvc/?username=suadarzimanli&label=Profile%20views&color=0e75b6&style=flat)
+<img src="https://komarev.com/ghpvc/?username=suadarzimanli&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
