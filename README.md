@@ -6,7 +6,7 @@
 
 - **Is cycling becoming less sensitive to rain? Fifteen years of bicycle, pedestrian and car counts from Zurich.** Under review, *Transportation Research Part A*. Code, data and web app: [zurich-cycling-weather](https://github.com/suadarzimanli/zurich-cycling-weather)
 - **Integrating Urban Data for One-Month-Ahead Forecasting of Reported Protest Counts** (with S. Simsek and C.-T. Lu). *IEEE International Conference on Big Data (BigData 2026)*, accepted.
-- **How predictable are reported protest counts? Persistence, drivers and pre-registered tests in four countries.** Single-author manuscript, ready for journal submission.
+- **How predictable are reported protest counts? Persistence, drivers and pre-registered tests in four countries.** Single-author manuscript. Under review, *Journal of Peace Research*.
 
 Working papers, open code and live apps: [research page](https://suadarzimanli.github.io/portfolio/research.html)
 
