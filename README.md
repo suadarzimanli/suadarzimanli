@@ -1,16 +1,26 @@
 # Suad Arzimanli
 
-<img align="right" alt="Coding" width="360" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGI5NGJkYjBlODM5ZDEzYTA1NTY4NzI4ZTFjOTE5YWFkMmVkYTFjMSZjdD1n/qgQUggAC3Pfv687qPC/giphy.gif">
+**Research:** data science for cities. Forecasting and causal analysis with mobility and Earth-observation data, with careful and reproducible evaluation. MSc student at the Faculty of Mathematics and Computer Science, University of Łódź. Looking for a PhD position from autumn 2027.
 
-**C# / .NET** developer with a strong side in **GIS** and **data**.
+### Papers
 
-I work on web apps, REST APIs, SQL Server, and map-driven systems — from backend services and integrations through to clean data pipelines and geospatial tooling.
+- **Is cycling becoming less sensitive to rain? Fifteen years of bicycle, pedestrian and car counts from Zurich.** Under review, *Transportation Research Part A*. Code, data and web app: [zurich-cycling-weather](https://github.com/suadarzimanli/zurich-cycling-weather)
+- **Integrating Urban Data for One-Month-Ahead Forecasting of Reported Protest Counts** (with S. Simsek and C.-T. Lu). *IEEE International Conference on Big Data (BigData 2026)*, accepted.
+- **How predictable are reported protest counts? Persistence, drivers and pre-registered tests in four countries.** Single-author manuscript, ready for journal submission.
 
-<br clear="right"/>
+Working papers, open code and live apps: [research page](https://suadarzimanli.github.io/portfolio/research.html)
 
 ---
 
-**Links:** [Portfolio](https://suadarzimanli.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/suadarzimanli/) · [Email](mailto:suad.arzimanli@gmail.com)
+### Industry work
+
+**C# / .NET** developer with a strong side in **GIS** and **data**. Technical Team Lead at DZ CIS.
+
+I work on web apps, REST APIs, SQL Server, and map-driven systems — from backend services and integrations through to clean data pipelines and geospatial tooling.
+
+---
+
+**Links:** [Research](https://suadarzimanli.github.io/portfolio/research.html) · [Portfolio](https://suadarzimanli.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/suadarzimanli/) · [Email](mailto:suad.arzimanli@gmail.com)
 
 ---
 
@@ -33,5 +43,3 @@ I work on web apps, REST APIs, SQL Server, and map-driven systems — from backe
   <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white" alt="Azure"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
-
-<img src="https://komarev.com/ghpvc/?username=suadarzimanli&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
